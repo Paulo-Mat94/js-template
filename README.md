@@ -1,0 +1,1 @@
+# JS Template\n\nTemplate base para projetos JavaScript.\n\n## Ferramentas\n- Prettier\n- Husky\n- lint-staged\n- ESLint\n\n## Como usar\n1. Copie os arquivos para o novo projeto\n2. npm install\n3. git init\n4. npx husky init\n5. npm init @eslint/config@latest
